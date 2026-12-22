@@ -39,15 +39,17 @@ export const about: Dictionary["about"] = {
     },
     "syeda-mehar-fatima": {
       name: "Syeda Mehar Fatima",
-      role: "Practice Manager",
-      subLine: "Practice operations & client administration",
+      role: "Managing Director",
+      subLine: "Firm management, client service & operations",
       bio: [
-        "Practice Manager of M.W. & Co. She manages client onboarding, engagement scheduling, document management and the day-to-day operations of the practice, and is the first point of contact for client administration.",
+        "Leads the management of the firm. She is responsible for client relationships, engagement resourcing and the standard of service clients receive, and oversees client onboarding, engagement scheduling, secondment logistics and the day-to-day running of the practice. She is the senior point of contact for clients on commercial and administrative matters, and works with the Proprietor to see that every engagement is staffed, scheduled and delivered as agreed.",
       ],
       tags: [
-        "Client onboarding",
-        "Engagement scheduling",
-        "Document management",
+        "Firm management",
+        "Client relationships",
+        "Engagement resourcing",
+        "Service delivery",
+        "Practice operations",
       ],
     },
     "anas-farooq-maniya": {
